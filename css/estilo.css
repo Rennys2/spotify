@@ -1,0 +1,75 @@
+/*
+* 
+* @author rennys ,maikel
+*/
+body {
+
+    background: url(../imagens/capa.png),
+        url(../imagens/ruido.png),
+        linear-gradient(50deg, #ff4169, #7c26f8);
+    background-attachment: fixed;
+}
+
+.navbar-custom .nav-link {
+    color: aliceblue;
+}
+
+.navbar-custom .nav-link:hover {
+    color: rgb(145, 228, 228);
+}
+
+/* tipografia */
+
+.btn-custom {
+    color: white;
+    border-radius: 50px;
+    text-transform: uppercase;
+    padding: 10px 20px;
+
+}
+
+.btn-roxo {
+    background-color: blueviolet;
+}
+
+.btn-roxo:hover {
+    background-color: rgb(82, 18, 141);
+    color: white;
+
+}
+
+.btn-branco {
+    border: 2px solid white;
+
+}
+
+.btn-branco:hover {
+    background-color: white;
+    color: black;
+}
+
+h1.destaque {
+    font-size: clamp(3rem, 10vw, 6rem);
+}
+
+.rotacionar {
+    transform: rotate(30deg);
+    padding-left: 80px;
+}
+
+#servicos h2,
+h3 {
+    color: #7c26f8;
+}
+
+#recursos h5 {
+    color: #9bf0e1;
+}
+
+#recursos {
+    color: white;
+}
+
+.branco {
+    color: white;
+}
