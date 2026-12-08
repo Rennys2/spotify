@@ -1,0 +1,191 @@
+/*
+*
+* @author rennys, maikel
+*/
+
+/* CONFIGURAÇÕES GERAIS */
+
+body {
+
+    background: url(../imagens/capa.png),
+        url(../imagens/ruido.png),
+        linear-gradient(50deg, #ff4169, #7c26f8);
+
+    background-attachment: fixed;
+    overflow-x: hidden;
+}
+
+
+/* NAVBAR */
+
+.navbar-custom .nav-link {
+    color: aliceblue;
+}
+
+.navbar-custom .nav-link:hover {
+    color: rgb(145, 228, 228);
+}
+
+
+/* BOTÕES */
+
+.btn-custom {
+    color: white;
+    border-radius: 50px;
+    text-transform: uppercase;
+    padding: 10px 20px;
+}
+
+.btn-roxo {
+    background-color: blueviolet;
+}
+
+.btn-roxo:hover {
+    background-color: rgb(82, 18, 141);
+    color: white;
+}
+
+.btn-branco {
+    border: 2px solid white;
+}
+
+.btn-branco:hover {
+    background-color: white;
+    color: black;
+}
+
+
+/* TIPOGRAFIA */
+
+h1.destaque {
+    font-size: clamp(2.5rem, 8vw, 6rem);
+}
+
+
+/* IMAGENS ROTACIONADAS */
+
+.rotacionar {
+    transform: rotate(30deg);
+    padding-left: 80px;
+}
+
+
+/* SERVIÇOS */
+
+#servicos h2,
+#servicos h3 {
+    color: #7c26f8;
+}
+
+
+/* RECURSOS */
+
+#recursos h5 {
+    color: #9bf0e1;
+}
+
+#recursos {
+    color: white;
+}
+
+
+/* ÍCONES */
+
+.branco {
+    color: white;
+}
+
+
+/* =================================
+   TABLETS
+================================= */
+
+@media (max-width: 991.98px) {
+
+    /* Menu */
+
+    .navbar-custom {
+        padding: 10px 0;
+    }
+
+    .navbar-collapse {
+        padding-top: 15px;
+    }
+
+    /* Imagens dos celulares */
+
+    .rotacionar {
+        transform: rotate(15deg);
+        padding-left: 30px;
+    }
+
+}
+
+
+/* =================================
+   CELULARES
+================================= */
+
+@media (max-width: 575.98px) {
+
+    /* CAPA */
+
+    h1.destaque {
+        font-size: 2.5rem;
+    }
+
+    .btn-custom {
+        display: inline-block;
+        width: 100%;
+        max-width: 290px;
+        margin: 5px auto;
+        font-size: 0.85rem;
+    }
+
+    /* SERVIÇOS */
+
+    #servicos {
+        text-align: center;
+    }
+
+    #servicos h2 {
+        font-size: 2.2rem;
+    }
+
+    #servicos h3 {
+        font-size: 1.5rem;
+    }
+
+    /* RECURSOS */
+
+    #recursos {
+        text-align: center;
+    }
+
+    #recursos h2 {
+        font-size: 2.5rem;
+    }
+
+    /* IMAGENS */
+
+    .rotacionar {
+        transform: none;
+        padding-left: 0;
+        margin-top: 20px;
+    }
+
+    /* RODAPÉ */
+
+    footer {
+        text-align: center;
+    }
+
+    footer .row>div {
+        margin-bottom: 15px;
+    }
+
+    footer .redes-sociais {
+        justify-content: center !important;
+    }
+
+}
